@@ -2,7 +2,7 @@
 
 Services de la plateforme SPATIAL AI (Université Numérique Cheikh Hamidou Kane). Dépôt compagnon : `spatial-ai-frontend`.
 
-**Licence : à définir.** Tant qu'aucune licence n'est ajoutée, tous les droits sont réservés à l'auteur.
+**Licence : [MIT](LICENSE)** — logiciel libre : chacun peut utiliser, modifier et redistribuer ce code, y compris commercialement.
 
 ## État
 
